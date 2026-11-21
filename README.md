@@ -1,5 +1,7 @@
 # Overtime Calculator
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Monthly ordinary wages + overtime hours -> overtime pay at the statutory double rate, with the rule and its source shown.
 
 ## Run
